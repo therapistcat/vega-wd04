@@ -35,6 +35,7 @@ import { NGOProvider } from './context/NGOContext';
 
 // Layout
 import AppLayout from './components/AppLayout';
+import CivicChatbot from './components/CivicChatbot';
 
 /* ---- helpers ---- */
 function getUser() {
@@ -157,6 +158,7 @@ export default function App() {
                     {/* Fallback */}
                     <Route path="*" element={<Navigate to="/" replace />} />
                 </Routes>
+                <CivicChatbot />
             </BrowserRouter>
         </NGOProvider>
     );
